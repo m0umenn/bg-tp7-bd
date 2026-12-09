@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mettre à jour une personne</title>
+</head>
+<body>
+    <h2>Mettre à jour une personne</h2>
+    
+    <form action="/updatePerson" method="POST">
+        <label>ID de la personne:</label>
+        <input type="number" name="valId" id="form_id" required><br><br>
+
+        <label>Nouveau Nom:</label>
+        <input type="text" name="valNom" id="form_nom" required><br><br>
+        
+        <label>Nouveau Prénom:</label>
+        <input type="text" name="valPrenom" id="form_prenom" required><br><br>
+        
+        <label>Nouveaux Points:</label>
+        <input type="number" name="valPoints" id="form_points" required><br><br>
+        
+        <button type="submit">Modifier</button>
+    </form>
+</body>
+</html>
